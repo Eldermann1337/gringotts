@@ -62,12 +62,12 @@ startingbalance:
 # globally (dis)allow use of vault types
 usevault:
   container: true
-  enderchest: true
+  enderchest: false
   # if true, denomination items located in shulker boxes, in the above enabled inventories, will be included to the denomination finding process
-  include-shulker-boxes: true
+  include-shulker-boxes: false
 
 # whether money/balance commands show vault and inventory balance separately
 balance:
-  show-vault: true
+  show-vault: false
   show-inventory: true
-  show-enderchest: true
+  show-enderchest: false

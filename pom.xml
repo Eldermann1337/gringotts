@@ -6,15 +6,11 @@
 
     <groupId>minecraftwars</groupId>
     <artifactId>gringotts</artifactId>
-    <version>3.0.1-SNAPSHOT</version>
+    <version>3.0.2-SNAPSHOT</version>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-
-        <!-- Paper 1.20.4 läuft auf Java 17 -->
         <maven.compiler.release>17</maven.compiler.release>
-
-        <!-- optional: falls du versions zentral halten willst -->
         <paper.api.version>1.20.4-R0.1-SNAPSHOT</paper.api.version>
         <bstats.version>3.0.2</bstats.version>
         <placeholderapi.version>2.11.6</placeholderapi.version>
@@ -45,7 +41,6 @@
         </resources>
 
         <plugins>
-            <!-- Compiler: wirklich auf 17 festnageln -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
@@ -56,7 +51,6 @@
                 </configuration>
             </plugin>
 
-            <!-- Sources Jar -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-source-plugin</artifactId>
@@ -71,7 +65,6 @@
                 </executions>
             </plugin>
 
-            <!-- Shade (bstats/paperlib relocation wie bei dir) -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-shade-plugin</artifactId>
@@ -106,7 +99,6 @@
                 </executions>
             </plugin>
 
-            <!-- Ebean Enhancement Tile (wie bei dir) -->
             <plugin>
                 <groupId>io.repaint.maven</groupId>
                 <artifactId>tiles-maven-plugin</artifactId>
@@ -122,7 +114,6 @@
     </build>
 
     <dependencies>
-        <!-- Paper API passend zum Server -->
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
@@ -152,7 +143,6 @@
             <optional>true</optional>
         </dependency>
 
-        <!-- Ebean: compile-classpath ja, aber nicht in Jar (Paper lädt libs zur Laufzeit) -->
         <dependency>
             <groupId>io.ebean</groupId>
             <artifactId>ebean-sqlite</artifactId>
